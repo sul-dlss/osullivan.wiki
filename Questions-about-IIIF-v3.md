@@ -5,7 +5,7 @@
       vs.  
       ```{"rights": [{"id": "http://example.org/rights/copyright.html", "format": "text/html"}]}```
 
-3.  `service`: is `id` required?  And if so, is it `@id` or `id`, or does that depend on the service? And does it always need to be a URI that can be dereferenced?
+3.  `service`: MUST it have `id`?  And if so, is it `@id` or `id`, or does that depend on the service? And does `(@)id` always need to be a URI that can be dereferenced?
 
 4.  `service`: MUST it have `@context`?  For example:
       ```    IIIF::V3::Presentation::Service.new(
