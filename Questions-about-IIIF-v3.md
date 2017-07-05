@@ -5,4 +5,4 @@
       vs.  
       ```{"rights": [{"id": "http://example.org/rights/copyright.html", "format": "text/html"}]}```
 
-3.  `service`:  should it be `@id` or `id` ?
+3.  `service`: is `id` required?  And if so, is it `@id` or `id`, or does that depend on the service?
