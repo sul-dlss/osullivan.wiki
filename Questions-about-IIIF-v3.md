@@ -18,4 +18,4 @@
       }]
     )```
 
-5.  `manifest`: MUST it have `items`?
+5.  `manifest`: MUST it have `items`?  MUST each item be a `Sequence` ?
