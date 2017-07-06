@@ -18,3 +18,4 @@
       }]
     )```
 
+5.  `manifest`: MUST it have `items`?
