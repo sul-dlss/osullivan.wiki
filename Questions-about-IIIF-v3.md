@@ -19,3 +19,5 @@
     )```
 
 5.  `manifest`: MUST it have `items`?  MUST each item be a `Sequence` ?
+
+6.  `manifest`: did legal `viewingHint` lose the `none` value for `manifest` in v3?
