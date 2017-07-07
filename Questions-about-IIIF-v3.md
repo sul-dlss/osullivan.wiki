@@ -29,6 +29,14 @@
 
       which doesn't have `label`.   Or does that sentence mean when you dereference the `id`, then you will see a `label` and a `format`?
 
+8.  `rendering` - ```A link to an external resource ... ``` - does this imply that `id` is a required property and it should be a dereferencable URI?  Also, must it be an Array?  Must each value be a JSON hash?
+
 8.  `duration` - clarify that it MUST be given in seconds as a non-negative floating point number.
 
 9.  `seeAlso` - example says `rendering` and doesn't have `profile`, which is a SHOULD have
+
+10. `seeAlso` - does ```A link to a machine readable document ...``` imply that `id` is a required property and it should be a dereferencable URI?  Must it be an Array?  Must each value be a JSON hash?
+
+11. `within` - does ```A link to a resource``` imply that `id` is a required property and it should be a dereferencable URI?  What properties are required?   The example shows the value as an Array ... must it always be an Array, or is it sometimes the Hash for a single resource?
+
+12. `thumbnail` - must be an Array?  each item in the array must be a JSON object with at least an id and type property?
