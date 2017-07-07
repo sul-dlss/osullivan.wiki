@@ -44,3 +44,5 @@
 13. `description` - must be an Array? each item in the array must be a JSON object?
 
 14. `attribution` - must be an Array?  etc.
+
+15. `label` - must be an Array as it is sometimes multi-valued?
