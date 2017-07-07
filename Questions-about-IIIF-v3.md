@@ -30,3 +30,5 @@
       which doesn't have `label`.   Or does that sentence mean when you dereference the `id`, then you will see a `label` and a `format`?
 
 8.  `duration` - clarify that it MUST be given in seconds as a non-negative floating point number.
+
+9.  `seeAlso` - example says `rendering` and doesn't have `profile`, which is a SHOULD have
