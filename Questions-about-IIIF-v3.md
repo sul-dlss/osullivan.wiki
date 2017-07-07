@@ -25,8 +25,6 @@
 
 7. `rendering`: ```A label and the format of the rendering resource must be supplied``` - the shown example is
 
-```json
-{"rendering": [{"id": "https://example.org/1.pdf", "format": "application/pdf"}]}
-```
+      ```json{"rendering": [{"id": "https://example.org/1.pdf", "format": "application/pdf"}]}```
 
-which doesn't have `label`.   Or does that sentence mean when you dereference the `id`, then you will see a `label` and a `format`
+      which doesn't have `label`.   Or does that sentence mean when you dereference the `id`, then you will see a `label` and a `format`
