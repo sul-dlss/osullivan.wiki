@@ -52,8 +52,8 @@
 
       which doesn't have `label`.   Or does that sentence mean when you dereference the `id`, then you will see a `label` and a `format`?
 2. `seeAlso` - example says `rendering` and doesn't have `profile`, which is a SHOULD have
-3. `startCanvas` - id MUST dereference to a Canvas?  May that Canvas be embedded here, and if so, must it have an id?
-4. `contentAnnotations` - id MUST dereference to a AnnotaitonCollection?  May that AnnotationCollection be embedded here, and if so, must it have an id?
+3. `startCanvas` - MUST be a string that is an id that MUST be http(s) URI? id MUST dereference to a Canvas?  May that Canvas be embedded here, and if so, must it have an id?
+4. `contentAnnotations` - MUST be a string that is an id that MUST be http(s) URI? id MUST dereference to a AnnotaitonCollection?  May that AnnotationCollection be embedded here, and if so, must it have an id?
 
 #### Paging Properties
 0. replace `layer` and `annotation list` with ... `AnnotationCollection`?  (also note Capitalization conventions?)
