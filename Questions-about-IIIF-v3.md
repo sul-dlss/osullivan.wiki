@@ -28,7 +28,7 @@
 
 #### Descriptive Properties
 1. `label` - must be an Array as it is sometimes multi-valued?
-2. `metadata` - must be an Array with entries as Hashes?  Each Hash entry MUST have (only?) `label` and `value` keys, with their values to be JSON object?
+2. `metadata` - must be an Array with entries as Hashes?  Each Hash entry MUST have (only?) `label` and `value` keys, with their values to be JSON objects?
 3. `description` - must be an Array as it can be multi-valued??
 4. `thumbnail` - must be an Array?  each item in the array must be a JSON object with at least an id and type property?
 
