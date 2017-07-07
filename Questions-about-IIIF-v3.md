@@ -10,11 +10,11 @@
 4.  `service`: MUST it have `@context`?  For example:
       ```ruby
     IIIF::V3::Presentation::Service.new(
-      'id' => "#{Settings.stacks.url}/auth/iiif",
+      'id' => "http://example.com/auth/iiif",
       'profile' => 'http://iiif.io/api/auth/1/login',
       'label' => 'Stanford-affiliated? Login to view',
       'service' => [{
-        'id' => "#{Settings.stacks.url}/image/iiif/token",
+        'id' => "http://example.com/image/iiif/token",
         'profile' => 'http://iiif.io/api/auth/1/token'
       }]
     )```
