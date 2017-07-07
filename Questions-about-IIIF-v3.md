@@ -40,3 +40,5 @@
 11. `within` - does ```A link to a resource``` imply that `id` is a required property and it should be a dereferencable URI?  What properties are required?   The example shows the value as an Array ... must it always be an Array, or is it sometimes the Hash for a single resource?
 
 12. `thumbnail` - must be an Array?  each item in the array must be a JSON object with at least an id and type property?
+
+13. `description` - must be an Array? each item in the array must be a JSON object?
