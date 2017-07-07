@@ -22,6 +22,8 @@
 
 6.  `canvas`: does it still use `content`?
 
+7.  `sequence`: MUST have `items`?
+
 ### Properties
 
 #### Descriptive Properties
