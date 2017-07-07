@@ -20,6 +20,8 @@
 
 5.  `manifest`: did legal `viewingHint` lose the `none` value for `manifest` in v3?
 
+6.  `canvas`: does it still use `content`?
+
 ### Properties
 
 #### Descriptive Properties
