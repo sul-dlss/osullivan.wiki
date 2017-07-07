@@ -8,7 +8,8 @@
 3.  `service`: MUST it have `id`?  And if so, is it `@id` or `id`, or does that depend on the service? And does `(@)id` always need to be a URI that can be dereferenced?
 
 4.  `service`: MUST it have `@context`?  For example:
-      ```    IIIF::V3::Presentation::Service.new(
+      ```ruby
+    IIIF::V3::Presentation::Service.new(
       'id' => "#{Settings.stacks.url}/auth/iiif",
       'profile' => 'http://iiif.io/api/auth/1/login',
       'label' => 'Stanford-affiliated? Login to view',
@@ -21,3 +22,11 @@
 5.  `manifest`: MUST it have `items`?  MUST each item be a `Sequence` ?
 
 6.  `manifest`: did legal `viewingHint` lose the `none` value for `manifest` in v3?
+
+7. `rendering`: ```A label and the format of the rendering resource must be supplied``` - the shown example is
+
+```json
+{"rendering": [{"id": "https://example.org/1.pdf", "format": "application/pdf"}]}
+```
+
+which doesn't have `label`.   Or does that sentence mean when you dereference the `id`, then you will see a `label` and a `format`
