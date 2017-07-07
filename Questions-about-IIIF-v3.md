@@ -42,3 +42,5 @@
 12. `thumbnail` - must be an Array?  each item in the array must be a JSON object with at least an id and type property?
 
 13. `description` - must be an Array? each item in the array must be a JSON object?
+
+14. `attribution` - must be an Array?  etc.
