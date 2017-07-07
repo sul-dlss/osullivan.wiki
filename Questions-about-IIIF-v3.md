@@ -23,8 +23,10 @@
 
 6.  `manifest`: did legal `viewingHint` lose the `none` value for `manifest` in v3?
 
-7. `rendering`: ```A label and the format of the rendering resource must be supplied``` - the shown example is
+7.  `rendering`: ```A label and the format of the rendering resource must be supplied``` - the shown example is
 
       ```json{"rendering": [{"id": "https://example.org/1.pdf", "format": "application/pdf"}]}```
 
       which doesn't have `label`.   Or does that sentence mean when you dereference the `id`, then you will see a `label` and a `format`?
+
+8.  `duration` - clarify that it MUST be given in seconds as a non-negative floating point number.
