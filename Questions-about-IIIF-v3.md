@@ -48,7 +48,7 @@
 4. `duration` - clarify that it MUST be given in seconds as a non-negative floating point number.
 
 #### Linking Properties
-0. values: must it be an Array of Hashes?  For each entry, which properties are required for each value?  (`id`? `format`?) Are additional properties allowed?  When does `id` need to be http(s)?  When does it need to be dereferencable?
+0. values: must it be an Array of Hashes?  For each entry, which properties are required for each value?  (`id`? `format`?) Are additional properties allowed?  When does `id` need to be a URI?  When does `id` need to be http(s)?  When does it need to be dereferencable?
 
 1. `rendering`: ```A label and the format of the rendering resource must be supplied``` - the shown example is
 
