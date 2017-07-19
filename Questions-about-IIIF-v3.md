@@ -68,3 +68,6 @@
 
 #### Structural Properties
 0. Please provide some guidance.  What are `structures`?  Has `content` been replaced by `items` in all classes?
+
+#### Canvas
+1.  It's not clear to me if height + width and/or duration must *always* be supplied.  We have .txt files in our manifests ... how should they be included, if not in a canvas?
