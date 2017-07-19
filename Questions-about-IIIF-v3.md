@@ -73,4 +73,4 @@
 1.  It's not clear to me if height + width and/or duration must *always* be supplied.  We have .txt files in our manifests ... how should they be included, if not in a canvas?
 
 #### Service
-1.  There is an example in the spec doc that includes a `height` attribute ... but that is verboten for Service, no?
+1.  There is an example in the spec doc that includes a `height` attribute ... but that is verboten for Service, no?  (search on "book1-page2")
