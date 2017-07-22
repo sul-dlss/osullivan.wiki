@@ -34,6 +34,9 @@
 
 3.  for 3d objects, a Canvas could have a `depth`
 
+#### Annotation
+1.  `id` - MUST it be a URI?
+
 #### Properties
 
 ##### Descriptive Properties
