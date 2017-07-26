@@ -36,6 +36,8 @@
 
 #### Annotation
 1.  `id` - MUST it be a URI?
+2. `target` - must it be an URI, in the context of IIIF?  "Although it seems redundant, when there is an annotation, the URI of the canvas must be repeated in the target field of the Annotation."  Or, must one of the targets be a URI?  (can there be multiple targets?
+3. `target` and `body` are not really described anywhere in the spec doc ... but they seem to be the JSON properties used ... 
 
 #### Properties
 
